@@ -1,0 +1,7 @@
+beautifulsoup4
+chromadb
+langchain-community
+langchain-core
+langchain-text-splitters
+openai
+sentence-transformers
