@@ -1,0 +1,484 @@
+{
+  "metadata": {
+    "source": "Hawaii Revised Statutes",
+    "source_base_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853",
+    "volume": 14,
+    "generated_on": "2026-12-30",
+    "description": "Section-link manifest transcribed from the official chapter overview pages. The chapter overview pages themselves are stored separately from the statutory sections."
+  },
+  "chapters": [
+    {
+      "chapter_id": "846",
+      "chapter_title": "Hawaii Criminal Justice Data Center; Civil Identification",
+      "overview_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0846/HRS_0846-.htm",
+      "directory_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/",
+      "parts": [
+        {
+          "part": "I",
+          "title": "Data Center",
+          "sections": [
+            {
+              "section": "846-1",
+              "section_title": "Definitions",
+              "filename": "HRS_0846-0001.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0001.htm",
+              "status": null
+            },
+            {
+              "section": "846-1.5",
+              "section_title": "Repealed",
+              "filename": "HRS_0846-0001_0005.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0001_0005.htm",
+              "status": "repealed"
+            },
+            {
+              "section": "846-2",
+              "section_title": "Establishment of the Hawaii criminal justice data center",
+              "filename": "HRS_0846-0002.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0002.htm",
+              "status": null
+            },
+            {
+              "section": "846-2.5",
+              "section_title": "Purpose of the criminal justice data center",
+              "filename": "HRS_0846-0002_0005.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0002_0005.htm",
+              "status": null
+            },
+            {
+              "section": "846-2.6",
+              "section_title": "Computerized fingerprint identification system",
+              "filename": "HRS_0846-0002_0006.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0002_0006.htm",
+              "status": null
+            },
+            {
+              "section": "846-2.7",
+              "section_title": "Criminal history record checks",
+              "filename": "HRS_0846-0002_0007.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0002_0007.htm",
+              "status": null
+            },
+            {
+              "section": "846-3",
+              "section_title": "Reporting to data center",
+              "filename": "HRS_0846-0003.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0003.htm",
+              "status": null
+            },
+            {
+              "section": "846-4",
+              "section_title": "Query of data center",
+              "filename": "HRS_0846-0004.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0004.htm",
+              "status": null
+            },
+            {
+              "section": "846-5",
+              "section_title": "Reporting of dispositions",
+              "filename": "HRS_0846-0005.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0005.htm",
+              "status": null
+            },
+            {
+              "section": "846-6",
+              "section_title": "Systematic audit",
+              "filename": "HRS_0846-0006.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0006.htm",
+              "status": null
+            },
+            {
+              "section": "846-7",
+              "section_title": "Security",
+              "filename": "HRS_0846-0007.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0007.htm",
+              "status": null
+            },
+            {
+              "section": "846-8",
+              "section_title": "Exclusions",
+              "filename": "HRS_0846-0008.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0008.htm",
+              "status": null
+            },
+            {
+              "section": "846-9",
+              "section_title": "Limitations on dissemination",
+              "filename": "HRS_0846-0009.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0009.htm",
+              "status": null
+            },
+            {
+              "section": "846-10",
+              "section_title": "Dissemination",
+              "filename": "HRS_0846-0010.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0010.htm",
+              "status": null
+            },
+            {
+              "section": "846-10.5",
+              "section_title": "Fees",
+              "filename": "HRS_0846-0010_0005.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0010_0005.htm",
+              "status": null
+            },
+            {
+              "section": "846-10.6",
+              "section_title": "Criminal history record improvement revolving fund; established",
+              "filename": "HRS_0846-0010_0006.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0010_0006.htm",
+              "status": null
+            },
+            {
+              "section": "846-11",
+              "section_title": "Coordination with department of corrections and rehabilitation",
+              "filename": "HRS_0846-0011.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0011.htm",
+              "status": null
+            },
+            {
+              "section": "846-12",
+              "section_title": "Juvenile records",
+              "filename": "HRS_0846-0012.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0012.htm",
+              "status": null
+            },
+            {
+              "section": "846-13",
+              "section_title": "Annual audits",
+              "filename": "HRS_0846-0013.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0013.htm",
+              "status": null
+            },
+            {
+              "section": "846-14",
+              "section_title": "Access and review",
+              "filename": "HRS_0846-0014.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0014.htm",
+              "status": null
+            },
+            {
+              "section": "846-15",
+              "section_title": "Rules and regulations",
+              "filename": "HRS_0846-0015.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0015.htm",
+              "status": null
+            },
+            {
+              "section": "846-16",
+              "section_title": "Violations",
+              "filename": "HRS_0846-0016.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0016.htm",
+              "status": null
+            },
+            {
+              "section": "846-17",
+              "section_title": "Administration of National Crime Prevention and Privacy Compact",
+              "filename": "HRS_0846-0017.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0017.htm",
+              "status": null
+            },
+            {
+              "section": "846-18",
+              "section_title": "Statistical crime reporting responsibility of county chiefs of police and state and county agencies",
+              "filename": "HRS_0846-0018.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0018.htm",
+              "status": null
+            }
+          ]
+        },
+        {
+          "part": "II",
+          "title": "Civil Identification--Repealed",
+          "sections": [
+            {
+              "section": "846-21 to 846-38",
+              "section_title": "Repealed",
+              "filename": "HRS_0846-0021.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0021.htm",
+              "status": "repealed_range"
+            }
+          ]
+        },
+        {
+          "part": "III",
+          "title": "Background Checks--Repealed",
+          "sections": [
+            {
+              "section": "846-41 to 846-45",
+              "section_title": "Repealed",
+              "filename": "HRS_0846-0041.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0041.htm",
+              "status": "repealed_range"
+            }
+          ]
+        },
+        {
+          "part": "IV",
+          "title": "Hate Crime Reporting",
+          "sections": [
+            {
+              "section": "846-51",
+              "section_title": "Definitions",
+              "filename": "HRS_0846-0051.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0051.htm",
+              "status": null
+            },
+            {
+              "section": "846-52",
+              "section_title": "Responsibility for system",
+              "filename": "HRS_0846-0052.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0052.htm",
+              "status": null
+            },
+            {
+              "section": "846-53",
+              "section_title": "Responsibility of agencies",
+              "filename": "HRS_0846-0053.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0053.htm",
+              "status": null
+            },
+            {
+              "section": "846-54",
+              "section_title": "Annual reports",
+              "filename": "HRS_0846-0054.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846/HRS_0846-0054.htm",
+              "status": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "846C",
+      "chapter_title": "National Crime Prevention and Privacy Compact",
+      "overview_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0846C/HRS_0846C-.htm",
+      "directory_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846C/",
+      "parts": [
+        {
+          "part": null,
+          "title": null,
+          "sections": [
+            {
+              "section": "846C-1",
+              "section_title": "Compact",
+              "filename": "HRS_0846C-0001.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846C/HRS_0846C-0001.htm",
+              "status": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "846D",
+      "chapter_title": "Juvenile Justice Information System",
+      "overview_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0846D/HRS_0846D-.htm",
+      "directory_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846D/",
+      "parts": [
+        {
+          "part": null,
+          "title": null,
+          "sections": [
+            {
+              "section": "846D-1",
+              "section_title": "Responsibility for system",
+              "filename": "HRS_0846D-0001.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846D/HRS_0846D-0001.htm",
+              "status": null
+            },
+            {
+              "section": "846D-2",
+              "section_title": "Juvenile justice information committee",
+              "filename": "HRS_0846D-0002.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846D/HRS_0846D-0002.htm",
+              "status": null
+            },
+            {
+              "section": "846D-3",
+              "section_title": "Responsibility of agencies",
+              "filename": "HRS_0846D-0003.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846D/HRS_0846D-0003.htm",
+              "status": null
+            },
+            {
+              "section": "846D-4",
+              "section_title": "Limitations on dissemination",
+              "filename": "HRS_0846D-0004.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846D/HRS_0846D-0004.htm",
+              "status": null
+            },
+            {
+              "section": "846D-5",
+              "section_title": "Responsibility of agencies",
+              "filename": "HRS_0846D-0005.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846D/HRS_0846D-0005.htm",
+              "status": null
+            },
+            {
+              "section": "846D-6",
+              "section_title": "Additional dissemination",
+              "filename": "HRS_0846D-0006.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846D/HRS_0846D-0006.htm",
+              "status": null
+            },
+            {
+              "section": "846D-7",
+              "section_title": "Penalty",
+              "filename": "HRS_0846D-0007.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846D/HRS_0846D-0007.htm",
+              "status": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "846E",
+      "chapter_title": "Registration of Sex Offenders and Other Covered Offenders and Public Access to Registration Information",
+      "overview_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0846E/HRS_0846E-.htm",
+      "directory_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/",
+      "parts": [
+        {
+          "part": null,
+          "title": null,
+          "sections": [
+            {
+              "section": "846E-1",
+              "section_title": "Definitions",
+              "filename": "HRS_0846E-0001.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0001.htm",
+              "status": null
+            },
+            {
+              "section": "846E-2",
+              "section_title": "Registration requirements",
+              "filename": "HRS_0846E-0002.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0002.htm",
+              "status": null
+            },
+            {
+              "section": "846E-3",
+              "section_title": "Access to registration information",
+              "filename": "HRS_0846E-0003.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0003.htm",
+              "status": null
+            },
+            {
+              "section": "846E-4",
+              "section_title": "Duties upon discharge, parole, or release of covered offender",
+              "filename": "HRS_0846E-0004.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0004.htm",
+              "status": null
+            },
+            {
+              "section": "846E-5",
+              "section_title": "Periodic verification of registration information",
+              "filename": "HRS_0846E-0005.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0005.htm",
+              "status": null
+            },
+            {
+              "section": "846E-6",
+              "section_title": "Requirement to register a change of registration information; verification by the attorney general",
+              "filename": "HRS_0846E-0006.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0006.htm",
+              "status": null
+            },
+            {
+              "section": "846E-7",
+              "section_title": "Notification by the attorney general of changes in registration information",
+              "filename": "HRS_0846E-0007.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0007.htm",
+              "status": null
+            },
+            {
+              "section": "846E-8",
+              "section_title": "Good faith immunity",
+              "filename": "HRS_0846E-0008.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0008.htm",
+              "status": null
+            },
+            {
+              "section": "846E-9",
+              "section_title": "Failure to comply with covered offender registration requirements",
+              "filename": "HRS_0846E-0009.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0009.htm",
+              "status": null
+            },
+            {
+              "section": "846E-10",
+              "section_title": "Termination of registration requirements",
+              "filename": "HRS_0846E-0010.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0010.htm",
+              "status": null
+            },
+            {
+              "section": "846E-11",
+              "section_title": "Repealed",
+              "filename": "HRS_0846E-0011.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0011.htm",
+              "status": "repealed"
+            },
+            {
+              "section": "846E-12",
+              "section_title": "Tolling",
+              "filename": "HRS_0846E-0012.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0012.htm",
+              "status": null
+            },
+            {
+              "section": "846E-13",
+              "section_title": "Repealed",
+              "filename": "HRS_0846E-0013.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846E/HRS_0846E-0013.htm",
+              "status": "repealed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "chapter_id": "846F",
+      "chapter_title": "Internet Crimes Against Children",
+      "overview_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS0846F/HRS_0846F-.htm",
+      "directory_url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846F/",
+      "parts": [
+        {
+          "part": null,
+          "title": null,
+          "sections": [
+            {
+              "section": "846F-1",
+              "section_title": "Short title",
+              "filename": "HRS_0846F-0001.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846F/HRS_0846F-0001.htm",
+              "status": null
+            },
+            {
+              "section": "846F-2",
+              "section_title": "Definitions",
+              "filename": "HRS_0846F-0002.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846F/HRS_0846F-0002.htm",
+              "status": null
+            },
+            {
+              "section": "846F-3",
+              "section_title": "Internet crimes against children fee",
+              "filename": "HRS_0846F-0003.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846F/HRS_0846F-0003.htm",
+              "status": null
+            },
+            {
+              "section": "846F-4",
+              "section_title": "Internet crimes against children special fund; established",
+              "filename": "HRS_0846F-0004.htm",
+              "url": "https://data.capitol.hawaii.gov/hrscurrent/Vol14_Ch0701-0853/HRS846F/HRS_0846F-0004.htm",
+              "status": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
